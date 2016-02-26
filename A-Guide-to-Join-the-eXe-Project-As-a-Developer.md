@@ -1,7 +1,4 @@
-=A Guide to Join the eXe Project As a Developer=
 '''v2, created 2014-02-20 / 2014-03-15.'''
-
-__TOC__
 
 The eXeLearning.net project is undergoing a reniassance becoming more successful, more internationalized and attracting developers from outside the Spanish speaking circle who did the majority of development recently. There are various meaningful ways to get involved with exeLearning.net (translation, documentation, evangelism, beta testing) - but these guidelines are for those who would like to get involved as a developer.
 
