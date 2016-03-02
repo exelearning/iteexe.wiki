@@ -1,0 +1,57 @@
+=== Developers Info: How to make a new idevice ===
+
+An idevice has two classes: the Idevice class itself (which contains persistent fields to save values given by the content author) and the Block class which renders the idevice into HTML or XML.  
+
+Take a look at example idevice - add fields that you want to be persistent.  In the Block class you need to implement:
+
+<b>renderPreview</b>: This renders the preview style which is shown during the editing after the user has clicked OK.  
+<ul>
+<li>Note that any resources in the package are now in the relative dir resources/resname</li>
+<li>Call common.ideviceHeader(self, style, "preview") before starting HTML output and call common.ideviceFooter(self, style, "preview") before ending HTML output</li>
+</ul>
+
+<b>renderView</b>: This renders the HTML as it will be exported and used 
+<ul>
+Call common.ideviceHeader(self, style, "view") before starting HTML output and call common.ideviceFooter(self, style, "view") before ending HTML output</li>
+</ul>
+
+
+<b>renderEdit</b>: This renders a form for the user to complete in EXE learning 
+
+<b>process</b>: Take the values from an http request during editing and set the fields on the Idevice object
+
+<b>renderXML</b> (optional): Render in simple XML for usage on a basic feature phone (J2ME app Ustad Mobile). 
+<br/>
+<br/>
+
+<b>IMPORTANT</b>: If you are developing your idevices whilst running the distribution in standalone mode from source you MUST delete the config/idevices directory in order for your new class to be used
+
+TODO: Howto Make a Hello World idevice sample
+
+=Controlling Appearance and collapse/expand behaviour=
+
+New styles have a +/- collapse/expand button next to them with Javascript using jquery.  If your idevice represents an activity of some kind or something more than a block of text you should set the properties title and idevice.emphasis to Idevice.SomeEmphasis .  This will create a container div that will be collapsed and the header will be left.
+
+If idevice.emphasis = Idevice.NoEmphasis then any div inside with device_inner in it's class will be collapsed.
+
+
+=Adding a new system Idevice=
+Given a name of NewIdevice and NewBlock make 
+
+in exe.webui.builtinblocks add a line:
+
+<pre>
+from exe.webui.newblock Import NewBlock
+</pre>
+
+in exe.engine.idevicestore:in function: __getFactoryExtendediDevices add a line:
+<pre>
+from exe.engine.NewIdevice import NewIdevice
+</pre>
+and
+<pre>
+factoryExtendedIdevices.append(NewIdevice())
+</pre>
+
+<b>Categorization</b>
+In exe/config.py, Config object field idevicesCategories. Is a dict with idevice lowercase name as key.
