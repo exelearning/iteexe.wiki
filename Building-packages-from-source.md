@@ -1,0 +1,1 @@
+To build eXe packages for Windows, Linux or MacOS see the README file in the directory for that platform under installs/
