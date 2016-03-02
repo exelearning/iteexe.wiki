@@ -34,5 +34,3 @@ The [https://developers.google.com/drive/v2/reference/files/insert insert method
 Examples in Google Documentation, and the actual prototype, use <code>mimetypes.guess_type</code> to guess the mimeType for the most common extensions (<code>*.html</code>, <code>*.png</code>, <code>*.jpg</code>, <code>*.css</code>, ...). The problem is that the every exported web site holds a <code>content.data</code> file, and <code>mimetypes.guess_type</code> does not recognize the <code>.data</code> extension. If the <code>mimeType</code> property would be really optional, content.data should be uploaded wihtout setting it, but when I tried that, an error was thrown. My guess is that the library validations are more strict than the Google Drive API. Maybe there is some workaround this.
 
 Right now, the prototype just skips this file and shows a warning to the user. As far as I know, this file is not needed to use the generated content, but it is needed to import the exported site back into eXe for editing.
-[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]
- Contact a human
