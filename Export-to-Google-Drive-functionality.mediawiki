@@ -3,7 +3,7 @@ The main goal for this task, is develop a feature to publish an eXe document as 
 
 Right now, this can be done exporting the eXe document as full web-site (Export > Web Site > Self-contained Folder), uploading the generated folder to the users GDrive account and then configuring the uploaded folder as public. This feature would save the user the last two steps. Obviously the user must log in his Google account, and eXe must ask permission to upload files, ideally just once.
 
-[[Archivo:Google_drive_export_activity.png]]
+[[https://github.com/antoniomonjef/imageneswiki/blob/master/Google_drive_export_activity.png]]
 
 The first and second steps are handled by Google's OAuth 2.0 flow, we just have to trigger the OAuth 2.0 and retrieve the resulting authorization token. The third step is already implemented in the export to Self-contained Folder. Fourth step involves iterating through the exported files, and invoking Google Drive API to upload each one of them (requires the retrieved auth token).
 
