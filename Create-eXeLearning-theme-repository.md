@@ -27,7 +27,7 @@ So, basically we get these fields:
 * Colors: users will be able to select the predominant colours of their theme from a defined list
 
 This is a rough diagram of the involved types
-
+![](https://dl.dropboxusercontent.com/u/3537039/wikiforja/ThemesRepositoryDatadictionary.png)
 [[File:ThemesRepositoryDatadictionary.png]]
 
 === Use cases ===
