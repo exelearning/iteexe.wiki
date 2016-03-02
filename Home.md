@@ -1,1 +1,1 @@
-Welcome to the iteexe wiki!
+Welcome to the eXeLearning.net wiki!
