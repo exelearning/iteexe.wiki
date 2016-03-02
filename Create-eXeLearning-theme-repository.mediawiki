@@ -27,17 +27,17 @@ So, basically we get these fields:
 * Colors: users will be able to select the predominant colours of their theme from a defined list
 
 This is a rough diagram of the involved types
-![](https://dl.dropboxusercontent.com/u/3537039/wikiforja/ThemesRepositoryDatadictionary.png)
-[[File:ThemesRepositoryDatadictionary.png]]
+
+[[https://github.com/antoniomonjef/imageneswiki/blob/master/ThemesRepositoryDatadictionary.png]]
 
 === Use cases ===
 
-[[File:ThemesRepositoryUseCaseStyles.png]]
+[[https://github.com/antoniomonjef/imageneswiki/blob/master/ThemesRepositoryUseCaseStyles.png]]
 
 
 === Sequence ===
 
-[[File:ThemesRepositorySequence.png]]
+[[https://github.com/antoniomonjef/imageneswiki/blob/master/ThemesRepositorySequence.png]]
 
 == Repository ==
 
@@ -414,12 +414,12 @@ In the Style Manager main panel (styles list), there will be a 'Styles repositor
 * Description (HTML)
 * A 'Read more' button, linking to the style info in the repository
 * An 'Install' button.
-[[Archivo:StylesRepositoryListStyles.png]]
+[[https://github.com/antoniomonjef/imageneswiki/blob/master/StylesRepositoryListStyles.png]]
 
 === Install style ===
 Clicking on 'Install' will download and import the style into eXe. A progress bar will be shown while downloading, and a on finish a message with the result of the operation. If the style is already installed, importing will fail. After downloanding, user will get back to the list of styles in the repository.
 
-[[Archivo:StylesRepositoryImportUrl.png]]
+[[https://github.com/antoniomonjef/imageneswiki/blob/master/StylesRepositoryImportUrl.png]]
 
 === Configure repository ===
 The repository XML-RPC server URL will be set as an application configuration, saved in the `exe.conf` file. Optionally it could be configurable by the user in the Tools > Preference form.
